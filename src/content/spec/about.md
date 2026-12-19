@@ -1,9 +1,11 @@
-# About
-This is the demo site for [Fuwari](https://github.com/saicaca/fuwari).
+# 关于我
 
-::github{repo="saicaca/fuwari"}
+你好，我是杰梦舒。
 
-> ### Sources of images used in this site
-> - [Unsplash](https://unsplash.com/)
-> - [星と少女](https://www.pixiv.net/artworks/108916539) by [Stella](https://www.pixiv.net/users/93273965)
-> - [Rabbit - v1.4 Showcase](https://civitai.com/posts/586908) by [Rabbit_YourMajesty](https://civitai.com/user/Rabbit_YourMajesty)
+我在研究超精密加工和激光加工，平时也用 MATLAB 和 Python 做仿真、分析实验数据。
+
+这个博客从一篇算法笔记开始。以后我想把做实验、写程序时遇到的问题和解决过程记下来，方便自己回头查，也希望能帮上遇到同样问题的人。
+
+偶尔读到一本好书，或是对一件小事有了新的想法，就写在随笔里。
+
+[在 GitHub 上找到我](https://github.com/Li-Chengxun)
